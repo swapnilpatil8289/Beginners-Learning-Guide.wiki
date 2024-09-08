@@ -8,4 +8,4 @@
 6. Learning guide for kubernates beginner's
 7. Learning guide for terraform Beginner's
 8. Learning guide for IoT Beginner's
-9.Learning guide for AI enthusiasts
+9. Learning guide for AI enthusiasts
