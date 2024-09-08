@@ -12,5 +12,5 @@
 9. Learning guide for docker beginner's
 10. Learning guide for kubernates beginner's
 11. Learning guide for terraform Beginner's
-12. Learning guide for IoT Beginner's
+12. Learning guide for IoT Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-IoT-Beginner's)
 13. Learning guide for AI enthusiasts
