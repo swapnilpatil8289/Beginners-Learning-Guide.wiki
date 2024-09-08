@@ -16,3 +16,5 @@
 13. Learning guide for kubernates beginner's
 14. Learning guide for terraform Beginner's
 16. Learning guide for AI enthusiasts
+
+<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="light" data-type="VERTICAL" data-vanity="swapnil-patil-72499861" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/swapnil-patil-72499861?trk=profile-badge">Swapnil Patil</a></div>
