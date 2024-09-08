@@ -1,4 +1,4 @@
-**Welcome to the Beginners-Learning-Guide wiki!**
+# Welcome to the Beginners-Learning-Guide wiki!
 
 1. Learning guide for Linux Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Linux-Beginner's)
 2. Learning guide for Git Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Git-Beginner's)
