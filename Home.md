@@ -1,6 +1,7 @@
 # Welcome to the Beginners-Learning-Guide wiki! 
 
 1. Learning guide for computer science fundamentals [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Computer-Science-Fundamentals)
+2. Learning guide on Software Engineering for Beginner's
 2. Learning guide for Linux Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Linux-Beginner's)
 2. Learning guide for Git Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Git-Beginner's)
 3. Learning guide on web technology fundamentals [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-on-Web-Technology-Fundamentals)
