@@ -14,6 +14,7 @@
 7. Learning guide for Networking Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Networking-Beginner's)
 8. Learning guide for Networking Protocols [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-guide-on-Networking-Protocols)
 9. Learning Guide for Databases Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Databases-Beginner's)
+10.Learning guide on Data Structure for Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-on-Data-Structure-for-Beginner's)
 10. Learning guide for cloud Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-guide-for-Cloud-Beginner's)
 11. Learning guide for IoT Beginner's [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-IoT-Beginner's)
 12. Learning guide for docker beginner's
