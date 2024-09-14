@@ -22,4 +22,4 @@
 13. Learning guide for kubernates beginner's
 14. Learning guide for terraform Beginner's
 16. Learning guide for AI enthusiasts
-17. Learning Guide for Object‐Oriented Programming (OOP) Beginners
+17. Learning Guide for Object‐Oriented Programming (OOP) Beginners [link](https://github.com/swapnilpatil8289/Beginners-Learning-Guide/wiki/Learning-Guide-for-Object%E2%80%90Oriented-Programming-(OOP)-Beginners)
